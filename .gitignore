@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+node_modules/
+app-backup.js
+*.bak
+*.backup
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
